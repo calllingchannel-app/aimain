@@ -9,7 +9,7 @@ const Header = () => {
           <div className="w-10 h-10 rounded-xl gradient-primary flex items-center justify-center glow-primary bg-zinc-950">
             <TrendingUp className="w-6 h-6 text-background" />
           </div>
-          <span className="text-xl font-bold">Sol AI
+          <span className="text-xl font-bold">crpai
         </span>
         </Link>
 
